@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 06:12",
+ "generated": "2026-12-04 19:36",
  "px_date": "2026-12-03",
  "prices_stale": false,
  "rules": {
@@ -32,7 +32,7 @@
    "spy_ret": 0.0092,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 16
+   "age_days": 17
   },
   {
    "investor": "Duan",
@@ -55,7 +55,7 @@
    "spy_ret": 0.0092,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 16
+   "age_days": 17
   },
   {
    "investor": "LiLu",
@@ -78,7 +78,7 @@
    "spy_ret": -0.041,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 108
+   "age_days": 109
   },
   {
    "investor": "LiLu",
@@ -101,7 +101,7 @@
    "spy_ret": -0.041,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 108
+   "age_days": 109
   },
   {
    "investor": "LiLu",
@@ -124,7 +124,7 @@
    "spy_ret": -0.041,
    "px_date": "2026-12-03",
    "stop_date": "2026-11-20",
-   "age_days": 108
+   "age_days": 109
   },
   {
    "investor": "Duan",
@@ -147,7 +147,7 @@
    "spy_ret": -0.041,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 108
+   "age_days": 109
   },
   {
    "investor": "Buffett",
@@ -181,7 +181,7 @@
    "spy_ret": -0.041,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 108
+   "age_days": 109
   },
   {
    "investor": "LiLu",
@@ -204,7 +204,7 @@
    "spy_ret": 0.0058,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 199
+   "age_days": 200
   },
   {
    "investor": "Hohn",
@@ -238,7 +238,7 @@
    "spy_ret": 0.0058,
    "px_date": "2026-12-03",
    "stop_date": "2026-10-29",
-   "age_days": 199
+   "age_days": 200
   },
   {
    "investor": "Duan",
@@ -261,7 +261,7 @@
    "spy_ret": 0.0023,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 197
+   "age_days": 198
   },
   {
    "investor": "Duan",
@@ -284,7 +284,7 @@
    "spy_ret": 0.0023,
    "px_date": "2026-12-03",
    "stop_date": "2026-11-12",
-   "age_days": 197
+   "age_days": 198
   },
   {
    "investor": "Duan",
@@ -307,7 +307,7 @@
    "spy_ret": 0.0023,
    "px_date": "2026-12-03",
    "stop_date": "2026-06-25",
-   "age_days": 197
+   "age_days": 198
   },
   {
    "investor": "Duan",
@@ -330,7 +330,7 @@
    "spy_ret": 0.0023,
    "px_date": "2026-12-03",
    "stop_date": "2026-07-27",
-   "age_days": 197
+   "age_days": 198
   },
   {
    "investor": "Duan",
@@ -353,7 +353,7 @@
    "spy_ret": 0.0023,
    "px_date": "2026-12-03",
    "stop_date": "2026-10-29",
-   "age_days": 197
+   "age_days": 198
   },
   {
    "investor": "Buffett",
@@ -387,7 +387,7 @@
    "spy_ret": 0.0058,
    "px_date": "2026-12-03",
    "stop_date": "2026-10-29",
-   "age_days": 199
+   "age_days": 200
   },
   {
    "investor": "Duan",
@@ -410,7 +410,7 @@
    "spy_ret": 0.0855,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 288
+   "age_days": 289
   },
   {
    "investor": "Duan",
@@ -433,7 +433,7 @@
    "spy_ret": 0.0855,
    "px_date": "2026-12-03",
    "stop_date": "2026-11-20",
-   "age_days": 288
+   "age_days": 289
   },
   {
    "investor": "Duan",
@@ -456,7 +456,7 @@
    "spy_ret": 0.0855,
    "px_date": "2026-12-03",
    "stop_date": "2026-06-23",
-   "age_days": 288
+   "age_days": 289
   },
   {
    "investor": "Duan",
@@ -490,7 +490,7 @@
    "spy_ret": 0.0855,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 288
+   "age_days": 289
   },
   {
    "investor": "Duan",
@@ -513,7 +513,7 @@
    "spy_ret": 0.0855,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 288
+   "age_days": 289
   },
   {
    "investor": "Hohn",
@@ -542,7 +542,7 @@
    "spy_ret": 0.1224,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 381
+   "age_days": 382
   },
   {
    "investor": "Duan",
@@ -565,7 +565,7 @@
    "spy_ret": 0.1224,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 381
+   "age_days": 382
   },
   {
    "investor": "LiLu",
@@ -588,7 +588,7 @@
    "spy_ret": 0.1644,
    "px_date": "2026-12-03",
    "stop_date": "2026-05-27",
-   "age_days": 475
+   "age_days": 476
   },
   {
    "investor": "Duan",
@@ -617,7 +617,7 @@
    "spy_ret": 0.1644,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 475
+   "age_days": 476
   },
   {
    "investor": "Hohn",
@@ -646,7 +646,7 @@
    "spy_ret": 0.2646,
    "px_date": "2026-12-03",
    "stop_date": null,
-   "age_days": 566
+   "age_days": 567
   },
   {
    "investor": "Duan",
@@ -669,7 +669,7 @@
    "spy_ret": 0.2326,
    "px_date": "2026-12-03",
    "stop_date": "2025-04-08",
-   "age_days": 653
+   "age_days": 654
   },
   {
    "investor": "Duan",
@@ -698,7 +698,7 @@
    "spy_ret": 0.2326,
    "px_date": "2026-12-03",
    "stop_date": "2025-04-08",
-   "age_days": 653
+   "age_days": 654
   }
  ],
  "investors": {
