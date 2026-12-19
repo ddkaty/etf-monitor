@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 10:33",
+ "generated": "2026-12-19 10:25",
  "px_date": "2026-12-17",
  "prices_stale": false,
  "rules": {
@@ -32,7 +32,7 @@
    "spy_ret": -0.0182,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 31
+   "age_days": 32
   },
   {
    "investor": "Duan",
@@ -55,7 +55,7 @@
    "spy_ret": -0.0182,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 31
+   "age_days": 32
   },
   {
    "investor": "LiLu",
@@ -73,12 +73,12 @@
    "divergence": [],
    "entry_date": "2026-08-17",
    "entry_px": 86.94,
-   "last_px": 86.53,
-   "ret": -0.0047,
+   "last_px": 86.29,
+   "ret": -0.0075,
    "spy_ret": -0.067,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 123
+   "age_days": 124
   },
   {
    "investor": "LiLu",
@@ -101,7 +101,7 @@
    "spy_ret": -0.067,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 123
+   "age_days": 124
   },
   {
    "investor": "LiLu",
@@ -124,7 +124,7 @@
    "spy_ret": -0.067,
    "px_date": "2026-12-17",
    "stop_date": "2026-11-20",
-   "age_days": 123
+   "age_days": 124
   },
   {
    "investor": "Duan",
@@ -142,12 +142,12 @@
    "divergence": [],
    "entry_date": "2026-08-17",
    "entry_px": 86.94,
-   "last_px": 86.53,
-   "ret": -0.0047,
+   "last_px": 86.29,
+   "ret": -0.0075,
    "spy_ret": -0.067,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 123
+   "age_days": 124
   },
   {
    "investor": "Buffett",
@@ -181,7 +181,7 @@
    "spy_ret": -0.067,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 123
+   "age_days": 124
   },
   {
    "investor": "LiLu",
@@ -204,7 +204,7 @@
    "spy_ret": -0.0215,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 214
+   "age_days": 215
   },
   {
    "investor": "Hohn",
@@ -238,7 +238,7 @@
    "spy_ret": -0.0215,
    "px_date": "2026-12-17",
    "stop_date": "2026-10-29",
-   "age_days": 214
+   "age_days": 215
   },
   {
    "investor": "Duan",
@@ -261,7 +261,7 @@
    "spy_ret": -0.0249,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 212
+   "age_days": 213
   },
   {
    "investor": "Duan",
@@ -284,7 +284,7 @@
    "spy_ret": -0.0249,
    "px_date": "2026-12-17",
    "stop_date": "2026-11-12",
-   "age_days": 212
+   "age_days": 213
   },
   {
    "investor": "Duan",
@@ -302,12 +302,12 @@
    "divergence": [],
    "entry_date": "2026-05-20",
    "entry_px": 98.15,
-   "last_px": 86.53,
-   "ret": -0.1184,
+   "last_px": 86.29,
+   "ret": -0.1208,
    "spy_ret": -0.0249,
    "px_date": "2026-12-17",
    "stop_date": "2026-06-25",
-   "age_days": 212
+   "age_days": 213
   },
   {
    "investor": "Duan",
@@ -330,7 +330,7 @@
    "spy_ret": -0.0249,
    "px_date": "2026-12-17",
    "stop_date": "2026-07-27",
-   "age_days": 212
+   "age_days": 213
   },
   {
    "investor": "Duan",
@@ -353,7 +353,7 @@
    "spy_ret": -0.0249,
    "px_date": "2026-12-17",
    "stop_date": "2026-10-29",
-   "age_days": 212
+   "age_days": 213
   },
   {
    "investor": "Buffett",
@@ -387,7 +387,7 @@
    "spy_ret": -0.0215,
    "px_date": "2026-12-17",
    "stop_date": "2026-10-29",
-   "age_days": 214
+   "age_days": 215
   },
   {
    "investor": "Duan",
@@ -410,7 +410,7 @@
    "spy_ret": 0.0561,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 303
+   "age_days": 304
   },
   {
    "investor": "Duan",
@@ -433,7 +433,7 @@
    "spy_ret": 0.0561,
    "px_date": "2026-12-17",
    "stop_date": "2026-11-20",
-   "age_days": 303
+   "age_days": 304
   },
   {
    "investor": "Duan",
@@ -451,12 +451,12 @@
    "divergence": [],
    "entry_date": "2026-02-18",
    "entry_px": 102.92,
-   "last_px": 86.53,
-   "ret": -0.1592,
+   "last_px": 86.29,
+   "ret": -0.1616,
    "spy_ret": 0.0561,
    "px_date": "2026-12-17",
    "stop_date": "2026-06-23",
-   "age_days": 303
+   "age_days": 304
   },
   {
    "investor": "Duan",
@@ -490,7 +490,7 @@
    "spy_ret": 0.0561,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 303
+   "age_days": 304
   },
   {
    "investor": "Duan",
@@ -513,7 +513,7 @@
    "spy_ret": 0.0561,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 303
+   "age_days": 304
   },
   {
    "investor": "Hohn",
@@ -542,7 +542,7 @@
    "spy_ret": 0.092,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 396
+   "age_days": 397
   },
   {
    "investor": "Duan",
@@ -565,7 +565,7 @@
    "spy_ret": 0.092,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 396
+   "age_days": 397
   },
   {
    "investor": "LiLu",
@@ -583,12 +583,12 @@
    "divergence": [],
    "entry_date": "2025-08-15",
    "entry_px": 118.95,
-   "last_px": 86.53,
-   "ret": -0.2726,
+   "last_px": 86.29,
+   "ret": -0.2746,
    "spy_ret": 0.1328,
    "px_date": "2026-12-17",
    "stop_date": "2026-05-27",
-   "age_days": 490
+   "age_days": 491
   },
   {
    "investor": "Duan",
@@ -617,7 +617,7 @@
    "spy_ret": 0.1328,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 490
+   "age_days": 491
   },
   {
    "investor": "Hohn",
@@ -646,7 +646,7 @@
    "spy_ret": 0.2303,
    "px_date": "2026-12-17",
    "stop_date": null,
-   "age_days": 581
+   "age_days": 582
   },
   {
    "investor": "Duan",
@@ -664,12 +664,12 @@
    "divergence": [],
    "entry_date": "2025-02-18",
    "entry_px": 128.46,
-   "last_px": 86.53,
-   "ret": -0.3264,
+   "last_px": 86.29,
+   "ret": -0.3283,
    "spy_ret": 0.1991,
    "px_date": "2026-12-17",
    "stop_date": "2025-04-08",
-   "age_days": 668
+   "age_days": 669
   },
   {
    "investor": "Duan",
@@ -698,7 +698,7 @@
    "spy_ret": 0.1991,
    "px_date": "2026-12-17",
    "stop_date": "2025-04-08",
-   "age_days": 668
+   "age_days": 669
   }
  ],
  "investors": {
@@ -1101,8 +1101,8 @@
        "q_avg": 43.38,
        "q_low": 39.77,
        "q_high": 47.25,
-       "last_px": 35.28,
-       "px_chg": -0.1867,
+       "last_px": 35.94,
+       "px_chg": -0.1715,
        "spy_chg": -0.0081
       },
       {
@@ -1350,8 +1350,8 @@
        "q_avg": 89.92,
        "q_low": 79.68,
        "q_high": 100.52,
-       "last_px": 113.12,
-       "px_chg": 0.258,
+       "last_px": 110.98,
+       "px_chg": 0.2342,
        "spy_chg": 0.0577
       },
       {
@@ -1574,8 +1574,8 @@
        "q_avg": 87.41,
        "q_low": 81.42,
        "q_high": 98.25,
-       "last_px": 109.92,
-       "px_chg": 0.2576,
+       "last_px": 109.47,
+       "px_chg": 0.2524,
        "spy_chg": 0.0577
       },
       {
@@ -1686,8 +1686,8 @@
        "q_avg": 41.55,
        "q_low": 39.13,
        "q_high": 43.99,
-       "last_px": 57.63,
-       "px_chg": 0.3869,
+       "last_px": 57.32,
+       "px_chg": 0.3795,
        "spy_chg": 0.0577
       }
      ]
@@ -1839,8 +1839,8 @@
        "q_avg": 85.87,
        "q_low": 77.33,
        "q_high": 94.51,
-       "last_px": 113.12,
-       "px_chg": 0.3173,
+       "last_px": 110.98,
+       "px_chg": 0.2924,
        "spy_chg": 0.064
       },
       {
@@ -1887,8 +1887,8 @@
        "q_avg": 83.24,
        "q_low": 74.85,
        "q_high": 91.65,
-       "last_px": 111.39,
-       "px_chg": 0.3382,
+       "last_px": 109.16,
+       "px_chg": 0.3114,
        "spy_chg": 0.064
       },
       {
@@ -1919,8 +1919,8 @@
        "q_avg": 98.15,
        "q_low": 90.56,
        "q_high": 108.33,
-       "last_px": 109.92,
-       "px_chg": 0.12,
+       "last_px": 109.47,
+       "px_chg": 0.1154,
        "spy_chg": 0.064
       },
       {
@@ -1951,8 +1951,8 @@
        "q_avg": 39.53,
        "q_low": 38.04,
        "q_high": 41.13,
-       "last_px": 57.63,
-       "px_chg": 0.4578,
+       "last_px": 57.32,
+       "px_chg": 0.4499,
        "spy_chg": 0.064
       },
       {
@@ -2377,8 +2377,8 @@
        "q_avg": 84.16,
        "q_low": 77.5,
        "q_high": 93.0,
-       "last_px": 86.53,
-       "px_chg": 0.0281,
+       "last_px": 86.29,
+       "px_chg": 0.0253,
        "spy_chg": -0.0534
       },
       {
@@ -2457,8 +2457,8 @@
        "q_avg": 215.32,
        "q_low": 150.09,
        "q_high": 282.82,
-       "last_px": 92.63,
-       "px_chg": -0.5698,
+       "last_px": 107.14,
+       "px_chg": -0.5024,
        "spy_chg": -0.0534
       },
       {
@@ -2473,8 +2473,8 @@
        "q_avg": 138.41,
        "q_low": 108.27,
        "q_high": 162.0,
-       "last_px": 147.21,
-       "px_chg": 0.0635,
+       "last_px": 152.41,
+       "px_chg": 0.1011,
        "spy_chg": -0.0534
       },
       {
@@ -2489,8 +2489,8 @@
        "q_avg": 115.58,
        "q_low": 96.14,
        "q_high": 132.32,
-       "last_px": 82.92,
-       "px_chg": -0.2825,
+       "last_px": 83.58,
+       "px_chg": -0.2768,
        "spy_chg": -0.0534
       },
       {
@@ -2505,8 +2505,8 @@
        "q_avg": 77.15,
        "q_low": 60.35,
        "q_high": 103.23,
-       "last_px": 40.71,
-       "px_chg": -0.4723,
+       "last_px": 44.86,
+       "px_chg": -0.4185,
        "spy_chg": -0.0534
       },
       {
@@ -2578,8 +2578,8 @@
        "q_avg": 92.38,
        "q_low": 73.3,
        "q_high": 104.79,
-       "last_px": 86.53,
-       "px_chg": -0.0634,
+       "last_px": 86.29,
+       "px_chg": -0.066,
        "spy_chg": -0.0081
       },
       {
@@ -2658,8 +2658,8 @@
        "q_avg": 197.59,
        "q_low": 95.92,
        "q_high": 302.52,
-       "last_px": 92.63,
-       "px_chg": -0.5312,
+       "last_px": 107.14,
+       "px_chg": -0.4578,
        "spy_chg": -0.0081
       },
       {
@@ -2706,8 +2706,8 @@
        "q_avg": 125.27,
        "q_low": 94.81,
        "q_high": 145.81,
-       "last_px": 82.92,
-       "px_chg": -0.3381,
+       "last_px": 83.58,
+       "px_chg": -0.3328,
        "spy_chg": -0.0081
       },
       {
@@ -2738,8 +2738,8 @@
        "q_avg": 142.07,
        "q_low": 94.75,
        "q_high": 195.54,
-       "last_px": 235.13,
-       "px_chg": 0.655,
+       "last_px": 241.1,
+       "px_chg": 0.697,
        "spy_chg": -0.0081
       }
      ]
@@ -2811,8 +2811,8 @@
        "q_avg": 105.11,
        "q_low": 96.19,
        "q_high": 122.66,
-       "last_px": 86.53,
-       "px_chg": -0.1767,
+       "last_px": 86.29,
+       "px_chg": -0.179,
        "spy_chg": 0.0577
       },
       {
@@ -2923,8 +2923,8 @@
        "q_avg": 121.71,
        "q_low": 87.81,
        "q_high": 161.38,
-       "last_px": 92.63,
-       "px_chg": -0.2389,
+       "last_px": 107.14,
+       "px_chg": -0.1197,
        "spy_chg": 0.0577
       },
       {
@@ -2955,8 +2955,8 @@
        "q_avg": 84.77,
        "q_low": 50.23,
        "q_high": 132.84,
-       "last_px": 40.71,
-       "px_chg": -0.5198,
+       "last_px": 44.86,
+       "px_chg": -0.4708,
        "spy_chg": 0.0577
       },
       {
@@ -2971,8 +2971,8 @@
        "q_avg": 152.9,
        "q_low": 128.84,
        "q_high": 181.68,
-       "last_px": 182.96,
-       "px_chg": 0.1966,
+       "last_px": 194.8,
+       "px_chg": 0.2741,
        "spy_chg": 0.0577
       },
       {
@@ -3003,8 +3003,8 @@
        "q_avg": 105.97,
        "q_low": 87.56,
        "q_high": 119.73,
-       "last_px": 235.13,
-       "px_chg": 1.2189,
+       "last_px": 241.1,
+       "px_chg": 1.2752,
        "spy_chg": 0.0577
       },
       {
@@ -3019,8 +3019,8 @@
        "q_avg": 185.08,
        "q_low": 150.82,
        "q_high": 234.53,
-       "last_px": 280.84,
-       "px_chg": 0.5174,
+       "last_px": 285.05,
+       "px_chg": 0.5401,
        "spy_chg": 0.0577
       },
       {
@@ -3035,8 +3035,8 @@
        "q_avg": 56.83,
        "q_low": 42.37,
        "q_high": 70.33,
-       "last_px": 58.37,
-       "px_chg": 0.0271,
+       "last_px": 65.79,
+       "px_chg": 0.1576,
        "spy_chg": 0.0577
       },
       {
@@ -3067,8 +3067,8 @@
        "q_avg": 150.32,
        "q_low": 121.98,
        "q_high": 177.18,
-       "last_px": 82.92,
-       "px_chg": -0.4484,
+       "last_px": 83.58,
+       "px_chg": -0.444,
        "spy_chg": 0.0577
       },
       {
@@ -3083,8 +3083,8 @@
        "q_avg": 86.78,
        "q_low": 69.15,
        "q_high": 108.86,
-       "last_px": 47.16,
-       "px_chg": -0.4566,
+       "last_px": 51.61,
+       "px_chg": -0.4053,
        "spy_chg": 0.0577
       },
       {
@@ -3172,8 +3172,8 @@
        "q_avg": 124.16,
        "q_low": 105.0,
        "q_high": 138.13,
-       "last_px": 86.53,
-       "px_chg": -0.303,
+       "last_px": 86.29,
+       "px_chg": -0.305,
        "spy_chg": 0.064
       },
       {
@@ -3236,8 +3236,8 @@
        "q_avg": 162.85,
        "q_low": 146.58,
        "q_high": 189.34,
-       "last_px": 82.92,
-       "px_chg": -0.4908,
+       "last_px": 83.58,
+       "px_chg": -0.4868,
        "spy_chg": 0.064
       },
       {
@@ -3284,8 +3284,8 @@
        "q_avg": 101.39,
        "q_low": 64.55,
        "q_high": 143.08,
-       "last_px": 47.16,
-       "px_chg": -0.5349,
+       "last_px": 51.61,
+       "px_chg": -0.491,
        "spy_chg": 0.064
       },
       {
@@ -3300,8 +3300,8 @@
        "q_avg": 153.78,
        "q_low": 129.75,
        "q_high": 189.19,
-       "last_px": 92.63,
-       "px_chg": -0.3977,
+       "last_px": 107.14,
+       "px_chg": -0.3033,
        "spy_chg": 0.064
       },
       {
@@ -3332,8 +3332,8 @@
        "q_avg": 78.23,
        "q_low": 59.05,
        "q_high": 103.25,
-       "last_px": 58.37,
-       "px_chg": -0.2538,
+       "last_px": 65.79,
+       "px_chg": -0.159,
        "spy_chg": 0.064
       }
      ]
@@ -3389,8 +3389,8 @@
        "q_avg": 118.37,
        "q_low": 102.41,
        "q_high": 134.86,
-       "last_px": 86.53,
-       "px_chg": -0.269,
+       "last_px": 86.29,
+       "px_chg": -0.271,
        "spy_chg": 0.1219
       },
       {
@@ -3405,8 +3405,8 @@
        "q_avg": 131.03,
        "q_low": 103.83,
        "q_high": 179.9,
-       "last_px": 82.92,
-       "px_chg": -0.3672,
+       "last_px": 83.58,
+       "px_chg": -0.3621,
        "spy_chg": 0.1219
       },
       {
@@ -3539,8 +3539,8 @@
        "q_avg": 84.16,
        "q_low": 77.5,
        "q_high": 93.0,
-       "last_px": 86.53,
-       "px_chg": 0.0281,
+       "last_px": 86.29,
+       "px_chg": 0.0253,
        "spy_chg": -0.0534
       },
       {
@@ -3580,8 +3580,8 @@
        "q_avg": 92.38,
        "q_low": 73.3,
        "q_high": 104.79,
-       "last_px": 86.53,
-       "px_chg": -0.0634,
+       "last_px": 86.29,
+       "px_chg": -0.066,
        "spy_chg": -0.0081
       },
       {
@@ -3854,8 +3854,8 @@
        "q_avg": 9.44,
        "q_low": 4.12,
        "q_high": 20.06,
-       "last_px": 0.51,
-       "px_chg": -0.9463,
+       "last_px": 0.49,
+       "px_chg": -0.9485,
        "spy_chg": 0.064
       }
      ]
@@ -4040,8 +4040,8 @@
        "q_avg": 20.11,
        "q_low": 17.15,
        "q_high": 22.26,
-       "last_px": 24.1,
-       "px_chg": 0.1985,
+       "last_px": 24.49,
+       "px_chg": 0.2179,
        "spy_chg": -0.0534
       }
      ]
@@ -4097,8 +4097,8 @@
        "q_avg": 68.65,
        "q_low": 64.3,
        "q_high": 72.28,
-       "last_px": 61.58,
-       "px_chg": -0.1029,
+       "last_px": 60.05,
+       "px_chg": -0.1252,
        "spy_chg": -0.0081
       },
       {
@@ -4355,8 +4355,8 @@
        "q_avg": 63.88,
        "q_low": 58.52,
        "q_high": 67.47,
-       "last_px": 61.58,
-       "px_chg": -0.0361,
+       "last_px": 60.05,
+       "px_chg": -0.06,
        "spy_chg": 0.064
       },
       {

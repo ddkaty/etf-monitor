@@ -1,5 +1,16 @@
 [
  {
+  "form": "4",
+  "accession": "0001193125-26-503585",
+  "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml",
+  "issuer": "DELTA AIR LINES, INC.",
+  "ticker": "DAL",
+  "summary": "买入 3,815,762 股,价格 $79.40–$81.97",
+  "direction": "buy",
+  "investor": "Buffett",
+  "filing_date": "2026-12-18"
+ },
+ {
   "form": "SCHEDULE 13G/A",
   "accession": "0001193125-26-464219",
   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526464219/xslSCHEDULE_13G_X02/primary_doc.xml",
